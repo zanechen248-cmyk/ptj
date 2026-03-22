@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divination Web</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">DIVINATION WEB</p>
+        <h1>输入问题，选择体系，获得一次安静而清晰的占卜。</h1>
+        <p class="subtitle">
+          首期支持易学体系与塔罗体系。体验以简洁和解释深度为先，不过度渲染神秘，也不牺牲仪式感。
+        </p>
+      </header>
+
+      <main class="card">
+        <form id="divination-form" class="form">
+          <label class="field">
+            <span class="field-label">你的问题</span>
+            <textarea
+              id="question"
+              name="question"
+              rows="4"
+              maxlength="200"
+              placeholder="输入你此刻最想确认的问题"
+              required
+            ></textarea>
+          </label>
+
+          <fieldset class="system-field">
+            <legend class="field-label">占卜体系</legend>
+            <label class="system-option">
+              <input type="radio" name="system" value="yixue" />
+              <span>
+                <strong>易学体系</strong>
+                <em>偏趋势、时机、内外条件判断</em>
+              </span>
+            </label>
+            <label class="system-option">
+              <input type="radio" name="system" value="tarot" />
+              <span>
+                <strong>塔罗体系</strong>
+                <em>偏内在状态、关系张力、行动启发</em>
+              </span>
+            </label>
+          </fieldset>
+
+          <div class="actions">
+            <button type="submit" id="submit-btn">开始占卜</button>
+            <p id="status" class="status">输入问题并选择体系后即可开始。</p>
+          </div>
+        </form>
+
+        <section id="result" class="result hidden" aria-live="polite">
+          <div class="result-head">
+            <p id="result-system" class="result-system"></p>
+            <h2 id="result-summary"></h2>
+          </div>
+
+          <div class="result-block">
+            <p class="result-label">问题</p>
+            <p id="result-question"></p>
+          </div>
+
+          <div class="result-block">
+            <p class="result-label">体系解读</p>
+            <p id="result-interpretation"></p>
+          </div>
+
+          <div class="result-grid">
+            <div class="result-block">
+              <p class="result-label">关键信号</p>
+              <ul id="result-signals"></ul>
+            </div>
+            <div class="result-block">
+              <p class="result-label">行动建议</p>
+              <ul id="result-advice"></ul>
+            </div>
+          </div>
+
+          <p id="result-disclaimer" class="disclaimer"></p>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

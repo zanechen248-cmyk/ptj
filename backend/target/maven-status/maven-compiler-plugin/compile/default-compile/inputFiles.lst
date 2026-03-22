@@ -1,0 +1,9 @@
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/DivinationApplication.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/DivinationController.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/DivinationRequest.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/DivinationResponse.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/DivinationService.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/ErrorResponse.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/GlobalExceptionHandler.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/SafetyGuard.java
+/Users/chenshize/ptj/backend/src/main/java/com/divination/mvp/WebConfig.java

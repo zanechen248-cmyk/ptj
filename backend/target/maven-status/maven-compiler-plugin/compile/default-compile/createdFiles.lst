@@ -1,0 +1,9 @@
+com/divination/mvp/DivinationService.class
+com/divination/mvp/DivinationRequest.class
+com/divination/mvp/DivinationResponse.class
+com/divination/mvp/GlobalExceptionHandler.class
+com/divination/mvp/WebConfig.class
+com/divination/mvp/SafetyGuard.class
+com/divination/mvp/DivinationController.class
+com/divination/mvp/DivinationApplication.class
+com/divination/mvp/ErrorResponse.class
