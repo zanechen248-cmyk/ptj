@@ -9,6 +9,9 @@ public record DivinationRequest(
         String question,
 
         @NotBlank(message = "体系不能为空。")
-        String system
+        String system,
+
+        @Size(max = 512, message = "API Key 长度异常。")
+        String apiKey
 ) {
 }

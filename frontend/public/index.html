@@ -48,6 +48,31 @@
             </label>
           </fieldset>
 
+          <section class="api-panel">
+            <div class="api-panel-head">
+              <div>
+                <p class="field-label">OpenAI Key</p>
+                <p class="api-copy">可选。输入你自己的 OpenAI API Key 后，本次占卜将使用你的账号调用模型。</p>
+              </div>
+              <label class="api-switch">
+                <input type="checkbox" id="use-own-key" name="useOwnKey" />
+                <span>使用我自己的 Key</span>
+              </label>
+            </div>
+
+            <label class="field hidden" id="api-key-field">
+              <span class="field-label">你的 OpenAI API Key</span>
+              <input
+                id="api-key"
+                name="apiKey"
+                type="password"
+                autocomplete="off"
+                placeholder="sk-..."
+              />
+              <small class="api-note">默认只在当前页面内存中使用，不会自动保存。正式上线时必须配合 HTTPS。</small>
+            </label>
+          </section>
+
           <div class="actions">
             <button type="submit" id="submit-btn">开始占卜</button>
             <p id="status" class="status">输入问题并选择体系后即可开始。</p>

@@ -84,6 +84,41 @@ body {
   gap: 12px;
 }
 
+.api-panel {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: rgba(255, 252, 246, 0.48);
+}
+
+.api-panel-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.api-copy,
+.api-note {
+  margin: 8px 0 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.api-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 2px;
+  color: var(--text);
+}
+
+.api-switch input {
+  accent-color: var(--accent);
+}
+
 .field-label,
 .result-label {
   font-size: 13px;
@@ -108,6 +143,25 @@ textarea {
 }
 
 textarea:focus {
+  border-color: rgba(166, 106, 44, 0.48);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(166, 106, 44, 0.1);
+}
+
+input[type="password"] {
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: 18px;
+  padding: 16px 18px;
+  font: inherit;
+  font-size: 16px;
+  background: var(--surface-strong);
+  color: var(--text);
+  outline: none;
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+input[type="password"]:focus {
   border-color: rgba(166, 106, 44, 0.48);
   transform: translateY(-1px);
   box-shadow: 0 10px 30px rgba(166, 106, 44, 0.1);
@@ -263,6 +317,10 @@ ul {
 
   .hero h1 {
     line-height: 1.02;
+  }
+
+  .api-panel-head {
+    flex-direction: column;
   }
 
   .result-grid {
